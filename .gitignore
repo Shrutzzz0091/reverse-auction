@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Hardhat and build artifacts
+artifacts/
+build-info/
+cache/
+typechain/
+coverage/
+
+# OS editors
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Optional: lockfiles for other package managers
+package-lock.json
