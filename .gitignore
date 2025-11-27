@@ -24,4 +24,4 @@ Thumbs.db
 .vscode/
 
 # Optional: lockfiles for other package managers
-package-lock.json
+# (package-lock.json is intentionally not ignored; it should be committed)
